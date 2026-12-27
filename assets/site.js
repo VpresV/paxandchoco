@@ -2,7 +2,7 @@
 
 // Paste the Amazon product link here once the book has an ASIN,
 // e.g. "https://www.amazon.com/dp/B0XXXXXXXX". Empty = "Coming soon".
-const AMAZON_URL = "https://www.amazon.com/dp/B0HPKQ2WG3";
+const AMAZON_URL = "https://www.amazon.com/dp/B0HPKQ2WG3?plpRedirect=mhFallback";
 // Regional stores shown as small links under the main button. Empty list = hidden.
 const AMAZON_STORES = [
   [".de", "https://www.amazon.de/dp/B0HPKQ2WG3"],
